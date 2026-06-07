@@ -1,0 +1,70 @@
+/* FILE: frontend/src/index.css */
+/* PURPOSE: Global styles and Tailwind CSS import */
+
+/* Import Tailwind CSS 4 */
+@import 'tailwindcss';
+
+/* Custom theme configuration for LuxeStay */
+@theme {
+  /* Luxury brand colors */
+  --color-luxury-50: #fdf8f5;
+  --color-luxury-100: #f9ede6;
+  --color-luxury-200: #f2d9cc;
+  --color-luxury-300: #e8bfa8;
+  --color-luxury-400: #d99f7a;
+  --color-luxury-500: #c47a4d;
+  --color-luxury-600: #a85e33;
+  --color-luxury-700: #8a4722;
+  --color-luxury-800: #6e3519;
+  --color-luxury-900: #54240f;
+  
+  /* Gold accent */
+  --color-gold-50: #fef9e6;
+  --color-gold-500: #d4af37;
+  
+  /* Font families */
+  --font-serif: 'Playfair Display', 'Times New Roman', serif;
+  --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+}
+
+/* Base styles */
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: white;
+    color: #1a1a1a;
+  }
+  
+  /* Ensure minimum font size for accessibility */
+  html {
+    font-size: 16px;
+  }
+  
+  /* Touch-friendly tap targets (implied feature) */
+  button, 
+  a,
+  [role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
